@@ -1,0 +1,1 @@
+For my embedded systems design individual project, I plan to make an Arduino controlled pinball machine. By implementing a relay shield, my Arduino will be able to drive higher loads, such as the solenoids used to control paddles and bumpers in a pinball machine.
